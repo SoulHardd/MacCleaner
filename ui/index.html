@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' wails:; script-src 'self' 'unsafe-inline'">
+  <title>MacCleaner</title>
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+  <div class="drag"></div>
+  <aside>
+    <div class="brand"><img src="logo.png" alt="">MacCleaner</div>
+    <nav id="nav"></nav>
+    <div class="spacer"></div>
+    <button id="settings"></button>
+    <div id="device"></div>
+  </aside>
+  <main>
+    <header>
+      <h1 id="heading"></h1>
+      <span class="sub" id="context"></span>
+    </header>
+    <div id="view"></div>
+  </main>
+  <dialog id="uninstall"></dialog>
+  <dialog id="confirm">
+    <h2 id="confirmTitle">Переместить в Корзину?</h2>
+    <p id="confirmText"></p>
+    <div id="confirmFiles"></div>
+    <div class="actions">
+      <button id="cancel" autofocus>Отмена</button>
+      <button class="primary" id="accept">В Корзину</button>
+    </div>
+  </dialog>
+  <div id="notice" role="alert" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>
